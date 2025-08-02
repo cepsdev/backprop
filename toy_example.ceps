@@ -1,0 +1,18 @@
+
+computation{
+	kind Input;
+	Input x;
+	f_0 = beta_0 +omega_0 * x;
+	h_1 = sin(f_0);
+	f_1 = beta_1 + omega_1 * h_1;
+	h_2 = exp(f_1);
+	f_2 = beta_2 + omega_2 * h_2;
+	h_3 = cos(f_2);
+	f_3 = beta_3 + omega_3 * h_3;
+	l = (f_3 - y_i)^2.0;
+};
+
+backprop(
+	input{root.computation;}
+);
+
